@@ -459,7 +459,7 @@
             ],
             "spec": {
               "version": 3,
-n              "widgetType": "bar",
+              "widgetType": "bar",
               "frame": {
                 "title": "Revenue by Category",
                 "showTitle": true
